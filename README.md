@@ -5,7 +5,8 @@
 
 ## 0 => 1 ssh bandit0@bandit.labs.overthewire.org -p 2220
 
-```bandit0@bandit:~$ ls
+```
+bandit0@bandit:~$ ls
 readme
 bandit0@bandit:~$ cat readme
 Congratulations on your first steps into the bandit game!!
