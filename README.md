@@ -18,7 +18,7 @@ contribute to the OverTheWire community so we can keep these games free!
 The password you are looking for is: ZjLjTmM6FvvyRnrb2rfNWOZOTa6ip5If
 ```
 
-##1 => 2 ssh bandit1@bandit.labs.overthewire.org -p 2220
+## 1 => 2 ssh bandit1@bandit.labs.overthewire.org -p 2220
 ```
 bandit1@bandit:~$ l
 -
@@ -26,7 +26,7 @@ bandit1@bandit:~$ cat "./-"
 263JGJPfgU6LtdEvgfWU1XP5yac29mFx
 ```
 
-##2 => 3 ssh bandit2@bandit.labs.overthewire.org -p 2220
+## 2 => 3 ssh bandit2@bandit.labs.overthewire.org -p 2220
 ```
 bandit2@bandit:~$ ls
 --spaces in this filename--
@@ -34,7 +34,7 @@ bandit2@bandit:~$ cat ./--spaces\ in\ this\ filename--
 MNk8KNH3Usiio41PRUEoDFPqfxLPlSmx
 ```
 
-##3 => 4 ssh bandit3@bandit.labs.overthewire.org -p 2220
+## 3 => 4 ssh bandit3@bandit.labs.overthewire.org -p 2220
 ```
 bandit3@bandit:~/inhere$ ls -la
 total 12
@@ -45,7 +45,7 @@ bandit3@bandit:~/inhere$ cat ./...Hiding-From-You
 2WmrDFRmJIq3IPxneAaMGhap0pFhF3NJ
 ```
 
-##4 => 5 ssh bandit4@bandit.labs.overthewire.org -p 2220
+## 4 => 5 ssh bandit4@bandit.labs.overthewire.org -p 2220
 ```
 bandit4@bandit:~/inhere$ ls
 -file00  -file01  -file02  -file03  -file04  -file05  -file06  -file07  -file08  -file09
@@ -65,7 +65,7 @@ bandit4@bandit:~/inhere$ cat ./-file07
 4oQYVPkxZOOEOO5pTW81FB8j8lxXGUQw
 ```
 
-##5 => 6 ssh bandit5@bandit.labs.overthewire.org -p 2220
+## 5 => 6 ssh bandit5@bandit.labs.overthewire.org -p 2220
 
 ```
 bandit5@bandit:~$ ls
@@ -82,7 +82,7 @@ bandit5@bandit:~/inhere$ cat ./maybehere07/.file2
 HWasnPhtq9AVKe0dmk45nxy20cvUa6EG
 ```
 
-##6 => 7  ssh bandit6@bandit.labs.overthewire.org -p 2220
+## 6 => 7  ssh bandit6@bandit.labs.overthewire.org -p 2220
 
 ```
 bandit6@bandit:~$ ls -la
@@ -268,7 +268,7 @@ bandit6@bandit:/home$ cat /var/lib/dpkg/info/bandit7.password
 morbNTDkSW6jIlUc0ymOdMaLnOlFVAaj
 ```
 
-##7 => 8 ssh bandit7@bandit.labs.overthewire.org -p 2220
+## 7 => 8 ssh bandit7@bandit.labs.overthewire.org -p 2220
 ```
 bandit7@bandit:~$ ls
 data.txt
@@ -283,7 +283,7 @@ bandit7@bandit:~$ cat data.txt | grep "millionth" | xxd -d
 dfwvzFQi4mU0wfNbFOe9RoWskMLg7eEc 
 ```
 
-##8 => 9 ssh bandit8@bandit.labs.overthewire.org -p 2220
+## 8 => 9 ssh bandit8@bandit.labs.overthewire.org -p 2220
 ```
 bandit8@bandit:~$ ls
 data.txt
@@ -291,7 +291,7 @@ bandit8@bandit:~$ sort data.txt | uniq -u
 4CKMh1JI91bUIZZPXDqGanal4xvAg0JM
 ```
 
-##9 => 10 ssh bandit9@bandit.labs.overthewire.org -p 2220
+## 9 => 10 ssh bandit9@bandit.labs.overthewire.org -p 2220
 ```
 bandit9@bandit:~$ ls
 data.txt
@@ -315,7 +315,7 @@ bWG=cE>
 s=>5j
 Æxxhr=*
 ```
-##10 => 11 ssh bandit10@bandit.labs.overthewire.org -p 2220
+## 10 => 11 ssh bandit10@bandit.labs.overthewire.org -p 2220
 ```
 bandit10@bandit:~$ ls
 data.txt
@@ -323,7 +323,7 @@ bandit10@bandit:~$ cat data.txt | base64 -d
 The password is dtR173fZKb0RRsDFSGsg2RWnpNVj3qRr
 ```
 
-##11 => 12 ssh bandit11@bandit.labs.overthewire.org -p 2220
+## 11 => 12 ssh bandit11@bandit.labs.overthewire.org -p 2220
 ```
 bandit11@bandit:~$ ls
 data.txt
@@ -331,7 +331,7 @@ bandit11@bandit:~$ cat data.txt ø tr 'A-Za-z' 'N-ZA-Mn-za-m'
 The password is 7x16WNeHIi5YkIhWsfFIqoognUTyj9Q4
 ``` 
 
-##12 => 13 ssh bandit12@bandit.labs.overthewire.org -p 2220
+## 12 => 13 ssh bandit12@bandit.labs.overthewire.org -p 2220
 ```
 bandit12@bandit:~$ ls
 data.txt
@@ -499,7 +499,7 @@ bandit12@bandit:/tmp/tmp.9yh2ZT7RWf$ cat data8
 The password is FO5dwFsc0cbaIiH0h8J2eUks2vdTDwAn
 ```
 
-##13 => 14 ssh bandit13@bandit.labs.overthewire.org -p 2220
+## 13 => 14 ssh bandit13@bandit.labs.overthewire.org -p 2220
 ```
 bandit13@bandit:~$ ls -la
 total 28
@@ -539,7 +539,7 @@ YOUR-TERMINAL ~ % sudo nano  sshkey.private
 YOUR-TERMINAL ~ % ssh -i sshkey.private bandit14@bandit.labs.overthewire.org -p 2220
 
 ```
-##14 => 15 ssh bandit14@bandit.labs.overthewire.org -p 2220
+## 14 => 15 ssh bandit14@bandit.labs.overthewire.org -p 2220
 ```
 bandit14@bandit:~$ cat /etc/bandit_pass/bandit14
 MU4VWeTyJk8ROof1qqmcBPaLh7lDCPvS
@@ -548,7 +548,7 @@ MU4VWeTyJk8ROof1qqmcBPaLh7lDCPvS
 Correct!
 8xCjnmgoKbGLhHFAZlGE5Tmu4M2tKJQo
 ```
-##15 => 16 ssh bandit15@bandit.labs.overthewire.org -p 2220
+## 15 => 16 ssh bandit15@bandit.labs.overthewire.org -p 2220
 ```
 bandit15@bandit:~$ cat /etc/bandit_pass/bandit15 | openssl s_client -connect localhost:30001 -quiet
 Can't use SSL_get_servername
@@ -560,7 +560,7 @@ verify return:1
 Correct!
 kSkvUpMQ7lBYyCM4GBPvCvT1BfWRy0Dx
 ```
-##16 => 15 ssh bandit16@bandit.labs.overthewire.org -p 2220
+## 16 => 15 ssh bandit16@bandit.labs.overthewire.org -p 2220
 ```
 bandit16@bandit:~$ nmap -sV -p 31000-32000 localhost
 Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-06-09 14:02 UTC
@@ -594,7 +594,7 @@ YOUR_TERMINAL ~ % sudo nano ssh.key
 YOUR_TERMINAL ~ % ssh -i ssh.key bandit17@bandit.labs.overthewire.org -p 2220 
 
 ```
-##17 => 18 ssh bandit17@bandit.labs.overthewire.org -p 2220
+## 17 => 18 ssh bandit17@bandit.labs.overthewire.org -p 2220
 ```
 bandit17@bandit:~$ diff passwords.old passwords.new 
 42c42
@@ -607,7 +607,7 @@ x2gLTTjFwMOhQ8oWNbMN362QKxfRqGlO
 bandit17@bandit:~$ cat passwords.new | grep x2gLTTjFwMOhQ8oWNbMN362QKxfRqGlO
 x2gLTTjFwMOhQ8oWNbMN362QKxfRqGlO
 ```
-##18 => 19 ssh bandit18@bandit.labs.overthewire.org -p 2220
+## 18 => 19 ssh bandit18@bandit.labs.overthewire.org -p 2220
 ```
 arash@Arashs-MacBook-Air ~ % ssh bandit18@bandit.labs.overthewire.org -p 2220 ls 
                          _                     _ _ _   
@@ -639,7 +639,7 @@ bandit18@bandit.labs.overthewire.org's password:
 cGWpMaKXVwDUNgPAVJbWYuGHVn9zl3j8
 
 ```
-##19 => 20 ssh bandit19@bandit.labs.overthewire.org -p 2220
+## 19 => 20 ssh bandit19@bandit.labs.overthewire.org -p 2220
 
 ```
 bandit19@bandit:~$ ls
@@ -651,7 +651,7 @@ bandit19@bandit:~$ ./bandit20-do cat /etc/bandit_pass/bandit20
 0qXahG8ZjOVMN9Ghs7iOWsCfZyXOUbYO
 ```
 
-##20 => 21 ssh bandit20@bandit.labs.overthewire.org -p 2220
+## 20 => 21 ssh bandit20@bandit.labs.overthewire.org -p 2220
 ```
 Solution
 Using ’netcat’, we can create a connection in server mode - which listens for inbound connection. To have netcat send the password, I use echo and pipe it into netcat. The -n flag is to prevent newline characters in the input. Lastly, we let the process run in the background with &.
@@ -673,7 +673,7 @@ Read: 0qXahG8ZjOVMN9Ghs7iOWsCfZyXOUbYO
 Password matches, sending next password
 ```
 
-##21 => 22 ssh bandit21@bandit.labs.overthewire.org -p 2220
+## 21 => 22 ssh bandit21@bandit.labs.overthewire.org -p 2220
 ```
 bandit21@bandit:~$ ls -la
 total 24
@@ -698,7 +698,7 @@ bandit21@bandit:/etc/cron.d$ cat /tmp/t7O6lds9S0RqQh9aMcz6ShpAoZKF7fgv
 tRae0UfB9v0UzbCdn9cY0gQnds9GF58Q
 ```
 
-##22 => 23 ssh bandit22@bandit.labs.overthewire.org -p 2220
+## 22 => 23 ssh bandit22@bandit.labs.overthewire.org -p 2220
 ```
 bandit22@bandit:~$ cat /etc/cron.d/cronjob_bandit23
 @reboot bandit23 /usr/bin/cronjob_bandit23.sh  &> /dev/null
@@ -718,7 +718,7 @@ bandit22@bandit:~$ cat /tmp/8ca319486bfbbc3663ea0fbe81326349
 0Zf11ioIjMVN551jX3CmStKLYqjk54Ga
 ```
 
-##23 => 24 ssh bandit23@bandit.labs.overthewire.org -p 2220
+## 23 => 24 ssh bandit23@bandit.labs.overthewire.org -p 2220
 ```
 andit23@bandit:~$ cd /var/spool
 bandit23@bandit:/var/spool$ cd /tmp
@@ -753,7 +753,7 @@ bandit23@bandit:/tmp/gameplan$ cat password24
 gb8KRRCsshuZXI0tUuR6ypOFjiZbf3G8
 ```
 
-##24 => 25 ssh bandit24@bandit.labs.overthewire.org -p 2220
+## 24 => 25 ssh bandit24@bandit.labs.overthewire.org -p 2220
 
 ```
 bandit24@bandit:/tmp/tmp.FSZl4129yf$ nc localhost 30002
@@ -783,8 +783,7 @@ I am the pincode checker for user bandit25. Please enter the password for user b
 The password of user bandit25 is iCi86ttT4KSNe1armKiwbQNmB3YJP3q4
 ```
 
-##25 => 26 ssh bandit25@bandit.labs.overthewire.org -p 2220
+## 25 => 26 ssh bandit25@bandit.labs.overthewire.org -p 2220
 
 
-Happy hacking 👾
 
