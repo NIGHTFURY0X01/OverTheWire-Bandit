@@ -297,7 +297,7 @@ bandit9@bandit:~$ ls
 data.txt
 bandit9@bandit:~$ cat data.txt | base64 -d | grep "="
 base64: invalid input
-bandit9@bandit:~$ strings data.txt ø grep "="
+bandit9@bandit:~$ strings data.txt | grep "="
 ,U=ØÆ
 ========== the
 =>XO
