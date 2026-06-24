@@ -327,7 +327,7 @@ The password is dtR173fZKb0RRsDFSGsg2RWnpNVj3qRr
 ```
 bandit11@bandit:~$ ls
 data.txt
-bandit11@bandit:~$ cat data.txt ø tr 'A-Za-z' 'N-ZA-Mn-za-m'
+bandit11@bandit:~$ cat data.txt | tr 'A-Za-z' 'N-ZA-Mn-za-m'
 The password is 7x16WNeHIi5YkIhWsfFIqoognUTyj9Q4
 ``` 
 
